@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.victorragazzi.narradorpdf",
+        "sha256_cert_fingerprints": ["C9:92:73:CA:7F:48:0C:89:4A:1A:77:F4:30:2E:23:0D:72:94:71:D3:55:56:00:51:25:BE:BF:1D:20:52:F6:15"]
+      }
+    }]
